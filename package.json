@@ -1,7 +1,12 @@
 {
   "name": "twenty-diggerkit",
   "version": "0.1.0",
+  "description": "DiggerKit for Twenty: GoldDigger B2B lead-mining tools as in-app logic functions.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SassumiX/twenty-diggerkit.git"
+  },
   "engines": {
     "node": "^24.5.0 || ^26.5.1",
     "npm": "please-use-yarn",
